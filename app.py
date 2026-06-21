@@ -1,13 +1,14 @@
 from flask import Flask
+
 app = Flask(__name__)
 
 @app.route('/')
 def hello():
-    return 'Hello, Suhas'
+    return 'hello, Suhas'
 
-@app.route('/connect')
-def hello():
-    return 'connect'
+@app.route('/contact')
+def contact():
+    return "Contact"
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
